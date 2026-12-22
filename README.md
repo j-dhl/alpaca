@@ -219,46 +219,75 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.2** — developing · rubric 0.42.1 · recomputed 2026-12-22 · ↓ 2.7 from 53.9 (rubric 0.25.0, 2026-10-23)
 
-| Facet | Score |
-|---|---|
-| Discoverability | 75.0 |
-| Contract quality | 59.9 |
-| Contract governance | 31.8 |
-| Operational transparency | 63.2 |
-| Developer ergonomics | 53.6 |
-| Access clarity | 26.3 |
+> **Recomputation, not a pipeline re-emission.** These numbers were recomputed against the latest published rubric
+> (0.42.1) directly from Alpaca's own OpenAPI specifications and this profile's published-artifact inventory, because
+> the API Evangelist scorer and the artifact store were not reachable when the re-score was run. Every check, and how
+> each facet moved, is detailed in **[How this re-score was computed](#how-this-re-score-was-computed)** below.
+> Alpaca's own specs have not changed since the 0.25.0 scoring, so the movement below is almost entirely the newer
+> rubric applied to the same evidence.
 
-**Agent readiness 54.9** — agent-ready (gated down from agent-native)
+| Facet | Score | Was (0.25.0) |
+|---|---|---|
+| Discoverability | 75.0 | 75.0 |
+| Contract quality | 56.8 | 59.9 |
+| Contract governance | 31.8 | 31.8 |
+| Operational transparency | 57.2 | 63.2 |
+| Developer ergonomics | 52.3 | 53.6 |
+| Access clarity | 21.3 | 26.3 |
+
+**Agent readiness 51.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
+| Delegated Identity | served |
+| Protected Resource Metadata | verified |
 | Idempotency | documented (partial credit) |
-| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | partial |
-| Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
-| Agent Skills | yes |
+| Operation Distinctiveness | distinct |
+| Agentic Access | derived (partial credit) |
+| Pagination Ratio | partial |
+| Reversibility Documented | documented (partial credit) |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
+| Event Surface Described | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Error Semantics | derived (partial credit) — fires the agent-native gate |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | partial |
-| Operation Distinctiveness | distinct |
+| Onboarding Descriptor | — |
+| MCP Tool Quality | n/a (no live tools/list capture) |
+| Agent-Drivable CLI | n/a (no CLI) |
+| Frontier signals (DNS-AID, markdown negotiation, unattended grants, OSS agent tooling, OSS licence coverage, usage API, MCP registry listing, model metadata) | n/a (additive; absent) |
 
-**Regulatory alignment 40.7** — Securities & Market Data
+**Regulatory alignment 38.6** — Securities & Market Data (was 40.7)
 
-The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/alpaca/](https://apis.io/providers/alpaca/).
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The full per-check breakdown behind these recomputed numbers — which checks were earned, partial, missed or N/A, and how each facet moved from 0.25.0 — is in [How this re-score was computed](#how-this-re-score-was-computed) below. The provider's live profile, score history and peer comparison (last pipeline run at rubric 0.25.0) remain at [apis.io/providers/alpaca/](https://apis.io/providers/alpaca/).
+
+### How this re-score was computed
+
+This is a **rubric-faithful recomputation** against rubric 0.42.1, not a re-emission of the API Evangelist pipeline. The operational scorer (`api-search` `signals/score.rb`) and the artifact store (`apis.io`) were not reachable when it was run, so the score was recomputed from public evidence against the published rubric.
+
+**Evidence and method.** Contract Quality, create-or-update (upsert) and the spec-derived agent dimensions were computed **directly** from Alpaca's four first-party OpenAPI specs (`alpacahq/alpaca-docs`, 119 operations across trading, broker, data and oauth, frozen since 2025-04-10). Regulatory was computed directly against the `securities_market_data` regime. The link- and derived-artifact facets (Discoverability, Contract Governance, Operational Transparency, Developer Ergonomics, Access Clarity) were **anchored on the pipeline's own 0.25.0 output and adjusted only for the documented rubric changes** between 0.25.0 and 0.42.1, because those checks read catalogued pointers in the unreachable store. A few probe-only agent dimensions (auth discovery, delegated identity, protected-resource metadata) were **carried** from the prior scoring and not re-probed.
+
+**Why each facet moved:**
+
+- **Contract quality 59.9 → 56.8** — from the specs: 100% summary/description/tag/operationId coverage, but all OpenAPI 3.0.0 (no 3.1/3.2 version rungs, 10 pts), only 15% of operations document a 4xx schema (threshold 50%), and the event surface exists only as an API-Evangelist-**derived** AsyncAPI (0.25 credit). First-party contract credit (1.00) is intact.
+- **Operational transparency 63.2 → 57.2** — 0.28.0 added `deprecation_schedule` and `sla_published` to the denominator; Alpaca publishes neither as machine-readable data.
+- **Access clarity 26.3 → 21.3** — 0.28.0 added nine points of machine-readable commercial checks (terms, privacy, attestations, eligibility, AI preferences, data license *as data*); Alpaca publishes the human pages, not the machine-readable variants.
+- **Developer ergonomics 53.6 → 52.3** — 0.33.0 raised the CLI check 3 → 4; Alpaca ships no CLI.
+- **Discoverability 75.0** and **Contract governance 31.8** — no material rubric change; held at the 0.25.0 values.
+- **Regulatory 40.7 → 38.6** (Securities & Market Data) — earns OAuth scopes, authentication, security + vulnerability disclosure, terms, privacy, compliance/trust-center, and part of the graded domain-security probe (~3/6, estimated). Misses the securities-specific signals — named-standard conformance (FIX/MiFII/ISO 20022) and machine-readable entitlement/redistribution terms — and the newer privacy/governance-as-data checks. Its denominator grew faster than Alpaca's earned points.
+- **Agent readiness 54.9 → 51.9** — the denominator grew with dimensions Alpaca does not serve (agentic commerce, dynamic client registration, onboarding descriptor) and `agent_skills` is now graded down to a derived catalog skill. The score sits above the agent-native cut but is **gated to agent-ready** because the error envelope grades `derived` (only the broker spec ships a shared `Error` schema; trading and data document no 4xx schema) — the same gate that applied at 0.25.0.
+
+**Confidence.** Point estimate **51.2 ± ~2**. The main sensitivities are `response_coverage` strictness (two broker document-download endpoints return 301 only, worth ±5 contract-quality points), the unverified derived-AsyncAPI sub-checks, the carried probe-only auth dimensions (≈±3.5 agent points — from the specs alone, auth reads as a header API key rather than `served`), and the graded domain-security probe (estimated, not re-run). Everything computed directly from the frozen first-party specs is high confidence. Corrections and a full pipeline re-score can be requested as described below.
 
 ## How this profile is made
 
