@@ -72,25 +72,57 @@ Alpaca is an API-first commission-free stock and crypto trading broker offering 
 
 Everything profiled for Alpaca is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alpaca/](https://apis.io/providers/alpaca/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+**Access:** Freemium · self-serve signup. **Delivery:** hosted service — you call Alpaca's endpoints.
 
-- [Alpaca Trading API](https://apis.io/apis/alpaca/trading-api/) — The Alpaca Trading API enables commission-free trading of US-listed equities, options, and crypto. It exposes endpoints for orders, positions, account…
-- [Alpaca Accounts API](https://apis.io/apis/alpaca/alpaca-accounts-api/) — The Accounts API from Alpaca — 14 operation(s) for accounts.
-- [Alpaca Assets API](https://apis.io/apis/alpaca/alpaca-assets-api/) — The Assets API from Alpaca — 2 operation(s) for assets.
-- [Alpaca Calendar API](https://apis.io/apis/alpaca/alpaca-calendar-api/) — The Calendar API from Alpaca — 2 operation(s) for calendar.
-- [Alpaca Clock API](https://apis.io/apis/alpaca/alpaca-clock-api/) — The Clock API from Alpaca — 2 operation(s) for clock.
-- [Alpaca Corporate Actions API](https://apis.io/apis/alpaca/alpaca-corporate-actions-api/) — The Corporate Actions API from Alpaca — 1 operation(s) for corporate actions.
-- [Alpaca Crypto Pricing Data API](https://apis.io/apis/alpaca/alpaca-crypto-pricing-data-api-api/) — The Crypto Pricing Data API API from Alpaca — 17 operation(s) for crypto pricing data api.
-- [Alpaca Documents API](https://apis.io/apis/alpaca/alpaca-documents-api/) — The Documents API from Alpaca — 3 operation(s) for documents.
-- [Alpaca Events API](https://apis.io/apis/alpaca/alpaca-events-api/) — The Events API from Alpaca — 4 operation(s) for events.
-- [Alpaca Funding API](https://apis.io/apis/alpaca/alpaca-funding-api/) — The Funding API from Alpaca — 7 operation(s) for funding.
-- [Alpaca Journals API](https://apis.io/apis/alpaca/alpaca-journals-api/) — The Journals API from Alpaca — 4 operation(s) for journals.
-- [Alpaca Logo API](https://apis.io/apis/alpaca/alpaca-logo-api/) — The Logo API from Alpaca — 1 operation(s) for logo.
-- [Alpaca News API](https://apis.io/apis/alpaca/alpaca-news-api/) — The News API from Alpaca — 1 operation(s) for news.
-- [Alpaca Screener API](https://apis.io/apis/alpaca/alpaca-screener-api/) — The Screener API from Alpaca — 1 operation(s) for screener.
-- [Alpaca Stock Pricing Data API](https://apis.io/apis/alpaca/alpaca-stock-pricing-data-api-api/) — The Stock Pricing Data API API from Alpaca — 16 operation(s) for stock pricing data api.
-- [Alpaca Watchlist API](https://apis.io/apis/alpaca/alpaca-watchlist-api/) — The Watchlist API from Alpaca — 2 operation(s) for watchlist.
-- [Alpaca O Auth API](https://apis.io/apis/alpaca/alpaca-oauth-api/) — The OAuth API from Alpaca — 3 operation(s) for oauth.
+### APIs (45)
+
+APIs.io indexes Alpaca's **9 published API contracts** (Trading, Broker, Market Data, OAuth and others) as **45 per-resource APIs**, one per tag.
+
+- [Alpaca Accounts API](https://apis.io/apis/alpaca/alpaca-accounts-api/) — The Accounts API from Alpaca — 14 operations for accounts.
+- [Alpaca Assets API](https://apis.io/apis/alpaca/alpaca-assets-api/) — The Assets API from Alpaca — 2 operations for assets.
+- [Alpaca Calendar API](https://apis.io/apis/alpaca/alpaca-calendar-api/) — The Calendar API from Alpaca — 2 operations for calendar.
+- [Alpaca Clock API](https://apis.io/apis/alpaca/alpaca-clock-api/) — The Clock API from Alpaca — 2 operations for clock.
+- [Alpaca Corporate Actions API](https://apis.io/apis/alpaca/alpaca-corporate-actions-api/) — The Corporate Actions API from Alpaca — 1 operation for corporate actions.
+- [Alpaca Crypto Pricing Data API](https://apis.io/apis/alpaca/alpaca-crypto-pricing-data-api-api/) — 17 operations for crypto pricing data.
+- [Alpaca Documents API](https://apis.io/apis/alpaca/alpaca-documents-api/) — The Documents API from Alpaca — 3 operations for documents.
+- [Alpaca Events API](https://apis.io/apis/alpaca/alpaca-events-api/) — The Events API from Alpaca — 4 operations for events.
+- [Alpaca Funding API](https://apis.io/apis/alpaca/alpaca-funding-api/) — The Funding API from Alpaca — 7 operations for funding.
+- [Alpaca Journals API](https://apis.io/apis/alpaca/alpaca-journals-api/) — The Journals API from Alpaca — 4 operations for journals.
+- [Alpaca Logo API](https://apis.io/apis/alpaca/alpaca-logo-api/) — The Logo API from Alpaca — 1 operation for logo.
+- [Alpaca News API](https://apis.io/apis/alpaca/alpaca-news-api/) — The News API from Alpaca — 1 operation for news.
+- [Alpaca Screener API](https://apis.io/apis/alpaca/alpaca-screener-api/) — The Screener API from Alpaca — 1 operation for screener.
+- [Alpaca Stock Pricing Data API](https://apis.io/apis/alpaca/alpaca-stock-pricing-data-api-api/) — 16 operations for stock pricing data.
+- [Alpaca Watchlist API](https://apis.io/apis/alpaca/alpaca-watchlist-api/) — The Watchlist API from Alpaca — 2 operations for watchlist.
+- [Alpaca O Auth API](https://apis.io/apis/alpaca/alpaca-oauth-api/) — The OAuth API from Alpaca — 3 operations for oauth.
+- [Alpaca ACATS API](https://apis.io/apis/alpaca/alpaca-acats-api/) — Endpoints for initiating and tracking ACATS transfers.
+- [Alpaca Account Activities API](https://apis.io/apis/alpaca/alpaca-account-activities-api/) — 2 operations for account activities.
+- [Alpaca Account Configurations API](https://apis.io/apis/alpaca/alpaca-account-configurations-api/) — 1 operation for account configurations.
+- [Alpaca Agreements API](https://apis.io/apis/alpaca/alpaca-agreements-api/) — 1 operation for agreements.
+- [Alpaca Blocked Symbols API](https://apis.io/apis/alpaca/alpaca-blocked-symbols-api/) — 1 operation for blocked symbols.
+- [Alpaca Cash Interest API](https://apis.io/apis/alpaca/alpaca-cash-interest-api/) — 2 operations for cash interest.
+- [Alpaca Country Info API](https://apis.io/apis/alpaca/alpaca-country-info-api/) — 1 operation for country info.
+- [Alpaca Crypto API](https://apis.io/apis/alpaca/alpaca-crypto-api/) — Endpoints for cryptocurrencies.
+- [Alpaca Crypto Funding API](https://apis.io/apis/alpaca/alpaca-crypto-funding-api/) — 16 operations for crypto funding.
+- [Alpaca Fixed Income API](https://apis.io/apis/alpaca/alpaca-fixed-income-api/) — Endpoints for fixed income data.
+- [Alpaca FPSL Program API](https://apis.io/apis/alpaca/alpaca-fpsl-program-api/) — 3 operations for the fully paid securities lending (FPSL) program.
+- [Alpaca Funding Wallets API](https://apis.io/apis/alpaca/alpaca-funding-wallets-api/) — 8 operations for funding wallets.
+- [Alpaca Instant Funding API](https://apis.io/apis/alpaca/alpaca-instant-funding-api/) — 7 operations for instant funding.
+- [Alpaca IPO API](https://apis.io/apis/alpaca/alpaca-ipo-api/) — Endpoints for discovering and tracking IPO lifecycle data.
+- [Alpaca IRA API](https://apis.io/apis/alpaca/alpaca-ira-api/) — 1 operation for IRA accounts.
+- [Alpaca KYC API](https://apis.io/apis/alpaca/alpaca-kyc-api/) — 3 operations for KYC.
+- [Alpaca Locates API](https://apis.io/apis/alpaca/alpaca-locates-api/) — Endpoints for locate requests and quotes.
+- [Alpaca Logos API](https://apis.io/apis/alpaca/alpaca-logos-api/) — 1 operation for logos.
+- [Alpaca O Auth2 API](https://apis.io/apis/alpaca/alpaca-oauth2-api/) — OAuth2 endpoints.
+- [Alpaca Option API](https://apis.io/apis/alpaca/alpaca-option-api/) — Endpoints for option data.
+- [Alpaca Orders API](https://apis.io/apis/alpaca/alpaca-orders-api/) — 3 operations for orders.
+- [Alpaca Portfolio History API](https://apis.io/apis/alpaca/alpaca-portfolio-history-api/) — 2 operations for portfolio history.
+- [Alpaca Positions API](https://apis.io/apis/alpaca/alpaca-positions-api/) — 4 operations for positions.
+- [Alpaca Rebalancing API](https://apis.io/apis/alpaca/alpaca-rebalancing-api/) — 6 operations for rebalancing.
+- [Alpaca Reporting API](https://apis.io/apis/alpaca/alpaca-reporting-api/) — 3 operations for reporting.
+- [Alpaca Stock API](https://apis.io/apis/alpaca/alpaca-stock-api/) — Endpoints for stocks.
+- [Alpaca Tokenization API](https://apis.io/apis/alpaca/alpaca-tokenization-api/) — 11 operations for tokenization.
+- [Alpaca Trading API](https://apis.io/apis/alpaca/alpaca-trading-api/) — The Trading API from Alpaca — 12 operations for trading.
+- [Alpaca Watchlists API](https://apis.io/apis/alpaca/alpaca-watchlists-api/) — 4 operations for watchlists.
 
 ### Published properties
 
@@ -98,81 +130,72 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 #### AsyncAPI (1)
 
-Event-driven and webhook contracts.
+Event-driven and streaming contracts.
 
 - [Alpaca WebSocket Streaming APIs](https://apis.io/asyncapis/alpaca/alpaca-asyncapi/)
-
-#### Event channels (2)
-
-Individual events and webhooks the provider emits.
-
-- [trade_updates](https://apis.io/channels/alpaca/trade-updates/)
-- [/](https://apis.io/channels/alpaca/untitled/)
 
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
 
-- [alpaca-mcp.yml](https://apis.io/servers/alpaca/alpaca-mcp-yml/)
+- [Alpaca MCP Server](https://apis.io/servers/alpaca/alpaca-mcp-yml/) — remote MCP server at `broker-api.alpaca.markets` requiring OAuth; 69 tools listed.
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Alpaca Agentic Access](https://apis.io/agentic-access/alpaca/alpaca-agentic-access/)
+- [Alpaca Agentic Access](https://apis.io/agentic-access/alpaca/alpaca-agentic-access/) — 297 operations · 88 acting.
+
+#### Agent skills (12)
+
+Task-oriented skills an agent can follow against the API, listed on the [provider page](https://apis.io/providers/alpaca/): Broker API — Account Onboarding, Funding & Transfers, Integration, Journals, Market Data, Money Precision, Rate Limits & Resilience, Reconciliation & Idempotency, SSE Events, and Trading & Orders; Trading API — Backtest and Order Lifecycle.
 
 #### Collections (47)
 
 Postman and Open Collection request collections.
 
-- [Broker Account Activities API](https://apis.io/collections/alpaca/open-alpaca-account-activities-api/)
-- [Broker Account Activities Account Configurations API](https://apis.io/collections/alpaca/open-alpaca-account-configurations-api/)
-- [Broker Account Activities Accounts API](https://apis.io/collections/alpaca/open-alpaca-accounts-api/)
-- [Broker Account Activities Assets API](https://apis.io/collections/alpaca/open-alpaca-assets-api/)
-- [Broker API](https://apis.io/collections/alpaca/open-alpaca-broker-api/)
-- [Broker Account Activities Calendar API](https://apis.io/collections/alpaca/open-alpaca-calendar-api/)
-- [Broker Account Activities Clock API](https://apis.io/collections/alpaca/open-alpaca-clock-api/)
-- [Broker Account Activities Corporate Actions API](https://apis.io/collections/alpaca/open-alpaca-corporate-actions-api/)
-- [Broker Account Activities Crypto Pricing Data API API](https://apis.io/collections/alpaca/open-alpaca-crypto-pricing-data-api-api/)
-- [Market Data API](https://apis.io/collections/alpaca/open-alpaca-data-api/)
-- [Broker Account Activities Documents API](https://apis.io/collections/alpaca/open-alpaca-documents-api/)
-- [Broker Account Activities Events API](https://apis.io/collections/alpaca/open-alpaca-events-api/)
-- [Broker Account Activities Funding API](https://apis.io/collections/alpaca/open-alpaca-funding-api/)
-- [Broker Account Activities Journals API](https://apis.io/collections/alpaca/open-alpaca-journals-api/)
-- [Broker Account Activities Logo API](https://apis.io/collections/alpaca/open-alpaca-logo-api/)
-- [Broker Account Activities News API](https://apis.io/collections/alpaca/open-alpaca-news-api/)
-- [Broker Account Activities OAuth API](https://apis.io/collections/alpaca/open-alpaca-oauth-api/)
-- [Broker Account Activities Orders API](https://apis.io/collections/alpaca/open-alpaca-orders-api/)
-- [Broker Account Activities Portfolio History API](https://apis.io/collections/alpaca/open-alpaca-portfolio-history-api/)
-- [Broker Account Activities Positions API](https://apis.io/collections/alpaca/open-alpaca-positions-api/)
-- [Broker Account Activities Screener API](https://apis.io/collections/alpaca/open-alpaca-screener-api/)
-- [Broker Account Activities Stock Pricing Data API API](https://apis.io/collections/alpaca/open-alpaca-stock-pricing-data-api-api/)
-- [Broker Account Activities Trading API](https://apis.io/collections/alpaca/open-alpaca-trading-api/)
-- [Broker Account Activities Watchlist API](https://apis.io/collections/alpaca/open-alpaca-watchlist-api/)
-- [Broker Account Activities Watchlists API](https://apis.io/collections/alpaca/open-alpaca-watchlists-api/)
-- …and 22 more published on APIs.io
+- [Broker API (Open Collection)](https://apis.io/collections/alpaca/open-alpaca-broker-api/)
+- [Market Data API (Open Collection)](https://apis.io/collections/alpaca/open-alpaca-data-api/)
+- [Trading API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-trading-api/)
+- [Accounts API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-accounts-api/)
+- [Orders API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-orders-api/)
+- [Positions API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-positions-api/)
+- [Assets API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-assets-api/)
+- [Watchlists API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-watchlists-api/)
+- [Crypto Pricing Data API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-crypto-pricing-data-api-api/)
+- [Stock Pricing Data API (Postman)](https://apis.io/collections/alpaca/postman-alpaca-stock-pricing-data-api-api/)
+- …and 37 more (Postman and Open Collection) published on APIs.io
 
-#### Overlays (2)
+#### Overlays (50)
 
-OpenAPI overlays, including conversational phrasing for each operation.
+OpenAPI overlays — 45 per-API conversational-phrasing overlays, plus curated overlays:
 
-- [Alpaca Oauth Api Overlay](https://apis.io/overlays/alpaca/alpaca-oauth-api-overlay/)
-- [Alpaca Trading Api Overlay](https://apis.io/overlays/alpaca/alpaca-trading-api-overlay/)
+- [Alpaca OAuth API Overlay](https://apis.io/overlays/alpaca/alpaca-oauth-api-overlay/)
+- [Alpaca Trading API Overlay](https://apis.io/overlays/alpaca/alpaca-trading-api-overlay/)
+- [Alpaca US Market Data API Overlay](https://apis.io/overlays/alpaca/alpaca-us-market-data-api-overlay/)
+- [Alpaca US Trading API Overlay](https://apis.io/overlays/alpaca/alpaca-us-trading-api-overlay/)
+- [Alpaca Blocked Symbols API Certification Overlay](https://apis.io/overlays/alpaca/alpaca-blocked-symbols-api-certification-overlay/)
+- …and 45 per-API phrasing overlays published on APIs.io
 
-#### Governance rules (1)
+#### JSON Schema (52)
+
+Request and response data models extracted from the contracts. All 52 are published on the [provider page](https://apis.io/providers/alpaca/).
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
-- [Alpaca — asyncapi rules](https://apis.io/rules/alpaca/alpaca-asyncapi-spectral-rules/)
+- [Alpaca — AsyncAPI rules](https://apis.io/rules/alpaca/alpaca-asyncapi-spectral-rules/)
+- [Alpaca API rules](https://apis.io/rules/alpaca/alpaca-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Alpaca Authentication](https://apis.io/security/alpaca/alpaca-authentication/)
-- [Alpaca Domain Security](https://apis.io/security/alpaca/alpaca-domain-security/)
-- [Alpaca Trust Center](https://apis.io/security/alpaca/alpaca-trust-center/)
-- [Alpaca Vulnerability Disclosure](https://apis.io/security/alpaca/alpaca-vulnerability-disclosure/)
+- [Alpaca Authentication](https://apis.io/security/alpaca/alpaca-authentication/) — apiKey / http / oauth2 · 5 schemes
+- [Alpaca Domain Security](https://apis.io/security/alpaca/alpaca-domain-security/) — TLSv1.3 · HSTS · DMARC
+- [Alpaca Vulnerability Disclosure](https://apis.io/security/alpaca/alpaca-vulnerability-disclosure/) — HackerOne · contact published
+- [Alpaca Trust Center](https://apis.io/security/alpaca/alpaca-trust-center/) — SOC 2 · ISO 27001 · GDPR
 
 #### OAuth scopes (1)
 
@@ -180,23 +203,33 @@ The permissions the API asks for.
 
 - [Alpaca Scopes](https://apis.io/scopes/alpaca/alpaca-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Alpaca Plans Pricing](https://apis.io/plans/alpaca/alpaca-plans-pricing/)
+- [Alpaca Price Estimates](https://apis.io/plans/alpaca/alpaca-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Alpaca Rate Limits](https://apis.io/rate-limits/alpaca/alpaca-rate-limits/)
+- [Alpaca Rate Limits](https://apis.io/rate-limits/alpaca/alpaca-rate-limits/) — 12 limits
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Alpaca Finops](https://apis.io/finops/alpaca/alpaca-finops/)
+- [Alpaca FinOps](https://apis.io/finops/alpaca/alpaca-finops/)
+
+#### Policy, compliance and linked data (6)
+
+- [Alpaca Compliance](https://apis.io/compliance/alpaca/alpaca-compliance/)
+- [Alpaca Eligibility](https://apis.io/eligibility/alpaca/alpaca-eligibility/)
+- [Alpaca Data License](https://apis.io/data-licenses/alpaca/alpaca-data-license/)
+- [Alpaca Terms of Service](https://apis.io/api-terms/alpaca/alpaca-terms-of-service/)
+- [Alpaca Privacy Policy](https://apis.io/api-privacy/alpaca/alpaca-privacy-policy/)
+- [Alpaca JSON-LD Context](https://apis.io/jsonld/alpaca/alpaca-context/)
 
 ## Where to find this API
 
@@ -209,6 +242,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://alpaca.markets/data)
 - [Sign up](https://app.alpaca.markets/signup)
 - [Support](https://alpaca.markets/support)
+- [Community forum](https://forum.alpaca.markets/)
 - [Blog](https://alpaca.markets/blog/feed/)
 - [Security](https://alpaca.markets/security)
 - [Compliance](https://alpaca.markets/security)
@@ -219,44 +253,55 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 78.3** — exemplar · rubric 0.42.1 · scored 2026-12-21 · trend flat (+0.0)
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 59.9 |
-| Contract governance | 31.8 |
-| Operational transparency | 63.2 |
-| Developer ergonomics | 53.6 |
-| Access clarity | 26.3 |
+| Discoverability | 81.7 |
+| Contract quality | 73.8 |
+| Contract governance | 35.6 |
+| Operational transparency | 78.6 |
+| Developer ergonomics | 90.7 |
+| Access clarity | 72.3 |
 
-**Agent readiness 54.9** — agent-ready (gated down from agent-native)
+**Agent readiness 67.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Agentic Access | derived |
+| Reversibility Documented | documented |
 | MCP Server | verified |
-| Auth Clarity | served (partial credit) |
-| Idempotency | documented (partial credit) |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
-| Agent Skills | yes |
+| Auth Clarity | served |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | platform |
 | Well Known Catalog | yes |
-| Consent Identity | — |
-| Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | served (partial credit) |
+| Consent Identity | no |
+| Agent Card | no |
+| Dry Run Mode | no |
+| Delegated Identity | served |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
-| Agentic Commerce | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | no |
 | Pagination Ratio | partial |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | no |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | no |
+| DNS AID Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| OSS Agent Tooling | na |
+| CLI | three_quarters |
+| OSS License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
 
-**Regulatory alignment 40.7** — Securities & Market Data
+**Regulatory alignment 48.8** — Securities & Market Data (matched via tags)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/alpaca/](https://apis.io/providers/alpaca/).
 
